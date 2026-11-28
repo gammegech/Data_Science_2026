@@ -53,7 +53,7 @@ age.pop() # remove the last element of the list
 dct={"Africa":["Ethiopia", "Kenya", "Uganda"], "Europe":["Germany", "France", "Italy"]} # africa and europe are keys and the countries are values   
 dct
 dct.keys() # get the keys of the dictionary
-dct.values() # get the values of the dictionary
+dct.values() # get the values of the dictionarys
 dct["Africa"] # get the value of the key "Africa"
 dct["Europe"] # get the value of the key "Europe"
 dct["Asia"]=["China", "Japan", "India"] # add a new key and value pair to the dictionary
@@ -67,3 +67,5 @@ data=(["AAU", "AASTU","ASTU"], ("Unity", "Admas", "St.Mary's"))
 data[0][0] # get the first element of the first list
 data[0][0]="Addis Ababa University" # this will give an error because tuple is immutable
 data[0]=["Addis Ababa University", "Addis Ababa Science and Technology University","Adama Science and Technology University"] # this will give an error because tuple is immutable
+
+#Finished
